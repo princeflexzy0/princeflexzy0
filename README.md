@@ -22,7 +22,7 @@
 
 ## 🚀 About Me
 
-I'm a **Full-Stack Engineer**, **AI Automation Specialist**, **DevOps Engineer**, and **Forward Deployed Engineer** with **6+ years of experience** building production-grade software systems, AI-powered platforms, and cloud-native infrastructure.
+I'm a **Full-Stack Engineer**, **AI Automation Specialist**, **DevOps Engineer**, and **Forward Deployed Engineer** with **7+ years of experience** building production-grade software systems, AI-powered platforms, and cloud-native infrastructure.
 
 I embed directly with client engineering teams and fast-moving startups — parachuting into complex environments, rapidly understanding the codebase and business needs, and shipping production-ready features within days. I own the full stack so nothing falls through the cracks.
 
